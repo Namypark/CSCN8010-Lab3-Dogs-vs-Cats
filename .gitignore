@@ -1,0 +1,11 @@
+# Image data (downloaded from Kaggle by the notebook) - not tracked
+data/
+
+# Trained model checkpoints (.keras files are 4-210 MB); training histories are kept
+models/*.keras
+
+# Environments and caches
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
